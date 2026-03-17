@@ -35,6 +35,12 @@ public void yet_another_action() {
 @Then("I validate the outcomes")
 public void i_validate_the_outcomes() {
 	System.out.println(" validate ");
+	System.out.println(" validate ");
+
+	System.out.println(" validate ");
+
+	System.out.println(" validate ");
+
 }
 
 @And("check more outcomes")
